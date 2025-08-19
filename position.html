@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positions</title>
+    <style>
+        .swim-container {
+            position: relative;
+            border: 2px solid peru;
+        }
+
+        .box {
+            border: 2px dotted fuchsia;
+            width: 200px;
+        }
+
+        .ring {
+            position: sticky;
+            top: 0px;
+        }
+
+        .dummy {
+            border: 2px solid red;
+            height: 200px;
+            width: 200px;
+        }
+
+        /* .ring{
+             position: relative;
+            left: 50px;
+            top: 80px;
+        }  */
+        /* .ring{
+            position: absolute;
+            top: 100px;
+            left: 80px;
+         }  */
+
+        .another {
+            border: 2px dotted green;
+        }
+        .ring{
+            position: fixed;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>CSS Positions</h3>
+    <ol>
+        <!-- flow related -->
+        <li>static</li>
+        <li>relative</li>
+        <li>absolute</li>
+        <!-- scroll related -->
+        <li>fixed</li>
+        <li>sticky</li>
+    </ol>
+    <div class="swim-container">
+        <div class="box boy">
+            <img src="swim/boy.svg" alt="">
+        </div>
+        <div class="box ring">
+            <img src="swim/ring.svg" alt="">
+        </div>
+        <div class="box water">
+            <img src="swim/water.svg" alt="">
+        </div>
+
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+    </div>
+
+    <div class="another">
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+    </div>
+</body>
+
+</html>
